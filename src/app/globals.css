@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap");
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-primary: #f7f4ef;
+  --bg-secondary: #fffaf2;
+  --bg-glass: rgba(255, 255, 255, 0.75);
+  --border-glass: rgba(15, 23, 42, 0.08);
+  --accent: #d9730d;
+  --accent-hover: #b95f05;
+  --accent-glow: rgba(217, 115, 13, 0.22);
+  --text-primary: #15130f;
+  --text-secondary: #3d352d;
+  --text-muted: #8c7c6d;
+  --success: #1d9a6c;
+  --error: #d64545;
+  --input-bg: #fff4e4;
+  --input-border: #eadcc8;
+  --input-focus: rgba(217, 115, 13, 0.25);
+  --font-display: "Fraunces", serif;
+  --font-body: "Space Grotesk", sans-serif;
+  --shadow-soft: 0 18px 50px rgba(18, 15, 10, 0.12);
+  --shadow-float: 0 24px 60px rgba(18, 15, 10, 0.16);
+  --ring-soft: 0 0 0 1px rgba(21, 19, 15, 0.06);
+}
+
+html,
+body {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: radial-gradient(circle at 15% 20%, rgba(217, 115, 13, 0.16) 0%, transparent 40%),
+    radial-gradient(circle at 85% 10%, rgba(21, 131, 125, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 80% 85%, rgba(29, 154, 108, 0.14) 0%, transparent 45%),
+    linear-gradient(180deg, #f7f4ef 0%, #f1e7d6 100%);
+  background-attachment: fixed;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(217, 115, 13, 0.3);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 115, 13, 0.6);
+}
