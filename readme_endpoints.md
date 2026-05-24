@@ -144,10 +144,14 @@ Creates a category.
 Request (JSON)
 ```json
 {
-  "name": "Spices",
+  "name": "string",
   "business_type": "retail",
-  "subcategory": [{"name": "Whole"}, {"name": "Powder"}],
-  "admin_id": "65f1b8f2f3a0c12a1a0b0001"
+  "subcategory": [
+    {
+      "name": "string"
+    }
+  ],
+  "admin_id": "string"
 }
 ```
 
@@ -157,10 +161,14 @@ Response 200
   "message": "Category created successfully",
   "data": {
     "id": "65f1cc11f3a0c12a1a0b0003",
-    "name": "Spices",
+    "name": "string",
     "business_type": "retail",
-    "subcategory": [{"name": "Whole"}, {"name": "Powder"}],
-    "admin_id": "65f1b8f2f3a0c12a1a0b0001"
+    "subcategory": [
+      {
+        "name": "string"
+      }
+    ],
+    "admin_id": "string"
   }
 }
 ```
